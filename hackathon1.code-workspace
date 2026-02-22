@@ -1,0 +1,11 @@
+{
+  "folders": [
+    { "path": "tcm_backend", "name": "TCM Backend" },
+    { "path": "tcm_frontend", "name": "TCM Frontend" }
+  ],
+  "settings": {
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.import.maven.enabled": true,
+    "java.compile.nullAnalysis.mode": "disabled"
+  }
+}

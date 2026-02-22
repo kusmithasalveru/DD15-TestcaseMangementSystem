@@ -1,0 +1,10 @@
+export { Login } from './Login';
+export { Register } from './Register';
+export { ForgotPassword } from './ForgotPassword';
+export { ResetPassword } from './ResetPassword';
+export { Dashboard } from './Dashboard';
+export { CreateTestCase } from './CreateTestCase';
+export { ManageTestCases } from './ManageTestCases';
+export { ExecuteTests } from './ExecuteTests';
+export { Reports } from './Reports';
+export { AIInsights } from './AIInsights';

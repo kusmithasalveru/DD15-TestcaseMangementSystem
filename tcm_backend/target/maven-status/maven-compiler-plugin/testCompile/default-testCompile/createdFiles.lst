@@ -1,0 +1,9 @@
+com\tcm\backend\bdd\config\CucumberSpringConfig.class
+com\tcm\backend\bdd\runner\CucumberTestRunner.class
+com\tcm\backend\tdd\service\AuthServiceTest.class
+com\tcm\backend\tdd\service\TestCaseServiceTest.class
+com\tcm\backend\bdd\stepdefinitions\TestCaseSteps.class
+com\tcm\backend\bdd\stepdefinitions\ExecutionSteps.class
+com\tcm\backend\bdd\stepdefinitions\LoginSteps.class
+com\tcm\backend\bdd\stepdefinitions\BaseSteps.class
+com\tcm\backend\tdd\service\ExecutionServiceTest.class
